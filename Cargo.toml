@@ -1,0 +1,13 @@
+[package]
+name = "simplevtt_server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features=["full"] }
+#env_logger = "0.11.8"
+#log = "0.4.28"
+aes-gcm = "0.10.3"
+tokio-rustls = "0.26.4"
+tracing = "0.1.41"
+tracing-subscriber = "0.3.20"
