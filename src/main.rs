@@ -4,11 +4,11 @@ use tokio::join;
 use tokio::net::{TcpListener, UdpSocket};
 use crate::tcp::tcp_server;
 
-mod bufutil;
-mod message_encrypt;
-mod tcp;
-mod udp;
-mod message;
+pub mod bufutil;
+pub mod message_encrypt;
+pub mod tcp;
+pub mod udp;
+pub mod message;
 
 pub const ADDRS: [SocketAddr; 2] = [
     SocketAddr::new(IpAddr::V4(Ipv4Addr::from_bits(0)), 40600),
